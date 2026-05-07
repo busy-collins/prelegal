@@ -1,0 +1,30 @@
+{
+  "id": "nda-mutual",
+  "title": "Mutual Non-Disclosure Agreement",
+  "category": "contract",
+  "subcategory": "confidentiality",
+  "jurisdiction_default": "US",
+  "description": "A two-way confidentiality agreement for parties exchanging sensitive information while exploring a potential business relationship.",
+  "tags": ["nda", "confidentiality", "mutual", "contract"],
+  "variables": [
+    { "name": "effective_date", "label": "Effective date", "type": "date", "required": true, "description": "The date the agreement takes effect." },
+    { "name": "party_a_name", "label": "Party A legal name", "type": "string", "required": true, "description": "Full legal name of the first party." },
+    { "name": "party_a_entity_type", "label": "Party A entity type", "type": "string", "required": true, "description": "e.g., Delaware corporation, California LLC." },
+    { "name": "party_a_address", "label": "Party A address", "type": "string", "required": true, "description": "Principal place of business for Party A." },
+    { "name": "party_a_short_name", "label": "Party A short name", "type": "string", "required": true, "description": "Short reference name used throughout the document." },
+    { "name": "party_a_signatory_name", "label": "Party A signatory name", "type": "string", "required": true, "description": "Name of the person signing on behalf of Party A." },
+    { "name": "party_a_signatory_title", "label": "Party A signatory title", "type": "string", "required": true, "description": "Title of the Party A signatory." },
+    { "name": "party_b_name", "label": "Party B legal name", "type": "string", "required": true, "description": "Full legal name of the second party." },
+    { "name": "party_b_entity_type", "label": "Party B entity type", "type": "string", "required": true, "description": "e.g., Delaware corporation, California LLC." },
+    { "name": "party_b_address", "label": "Party B address", "type": "string", "required": true, "description": "Principal place of business for Party B." },
+    { "name": "party_b_short_name", "label": "Party B short name", "type": "string", "required": true, "description": "Short reference name used throughout the document." },
+    { "name": "party_b_signatory_name", "label": "Party B signatory name", "type": "string", "required": true, "description": "Name of the person signing on behalf of Party B." },
+    { "name": "party_b_signatory_title", "label": "Party B signatory title", "type": "string", "required": true, "description": "Title of the Party B signatory." },
+    { "name": "purpose", "label": "Purpose", "type": "multiline", "required": true, "description": "Short description of the business relationship being explored." },
+    { "name": "term_years", "label": "Term (years)", "type": "number", "required": true, "description": "How long the agreement remains in effect." },
+    { "name": "termination_notice_days", "label": "Termination notice (days)", "type": "number", "required": true, "description": "Days of written notice needed to terminate." },
+    { "name": "survival_years", "label": "Survival period (years)", "type": "number", "required": true, "description": "How long confidentiality obligations survive termination." },
+    { "name": "governing_law_state", "label": "Governing law (state/country)", "type": "string", "required": true, "description": "Jurisdiction whose laws govern the agreement." },
+    { "name": "has_residual_clause", "label": "Include residuals clause", "type": "boolean", "required": false, "description": "Adds a residuals clause permitting use of unaided memory." }
+  ]
+}

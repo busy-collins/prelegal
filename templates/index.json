@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "nda-mutual",
+      "title": "Mutual Non-Disclosure Agreement",
+      "category": "contract",
+      "subcategory": "confidentiality",
+      "jurisdiction_default": "US",
+      "tags": ["nda", "confidentiality", "mutual", "contract"],
+      "template_path": "nda-mutual/template.md",
+      "meta_path": "nda-mutual/meta.json"
+    },
+    {
+      "id": "nda-one-way",
+      "title": "One-Way Non-Disclosure Agreement",
+      "category": "contract",
+      "subcategory": "confidentiality",
+      "jurisdiction_default": "US",
+      "tags": ["nda", "confidentiality", "unilateral", "one-way", "contract"],
+      "template_path": "nda-one-way/template.md",
+      "meta_path": "nda-one-way/meta.json"
+    },
+    {
+      "id": "service-agreement",
+      "title": "Services Agreement",
+      "category": "contract",
+      "subcategory": "services",
+      "jurisdiction_default": "US",
+      "tags": ["services", "contract", "consulting", "vendor"],
+      "template_path": "service-agreement/template.md",
+      "meta_path": "service-agreement/meta.json"
+    },
+    {
+      "id": "employment-offer",
+      "title": "Employment Offer Letter",
+      "category": "employment",
+      "subcategory": "offer-letter",
+      "jurisdiction_default": "US",
+      "tags": ["employment", "offer-letter", "hiring", "at-will"],
+      "template_path": "employment-offer/template.md",
+      "meta_path": "employment-offer/meta.json"
+    },
+    {
+      "id": "demand-letter",
+      "title": "Demand Letter",
+      "category": "litigation",
+      "subcategory": "pre-litigation",
+      "jurisdiction_default": "US",
+      "tags": ["demand", "pre-litigation", "letter", "dispute"],
+      "template_path": "demand-letter/template.md",
+      "meta_path": "demand-letter/meta.json"
+    },
+    {
+      "id": "cease-and-desist",
+      "title": "Cease and Desist Letter",
+      "category": "litigation",
+      "subcategory": "pre-litigation",
+      "jurisdiction_default": "US",
+      "tags": ["cease-and-desist", "infringement", "ip", "letter", "pre-litigation"],
+      "template_path": "cease-and-desist/template.md",
+      "meta_path": "cease-and-desist/meta.json"
+    },
+    {
+      "id": "simple-will",
+      "title": "Simple Last Will and Testament",
+      "category": "estate-planning",
+      "subcategory": "will",
+      "jurisdiction_default": "US",
+      "tags": ["will", "estate-planning", "testamentary"],
+      "template_path": "simple-will/template.md",
+      "meta_path": "simple-will/meta.json"
+    },
+    {
+      "id": "residential-lease",
+      "title": "Residential Lease Agreement",
+      "category": "real-estate",
+      "subcategory": "residential-lease",
+      "jurisdiction_default": "US",
+      "tags": ["lease", "rental", "residential", "real-estate", "tenant", "landlord"],
+      "template_path": "residential-lease/template.md",
+      "meta_path": "residential-lease/meta.json"
+    }
+  ]
+}

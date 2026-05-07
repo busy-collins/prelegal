@@ -1,0 +1,26 @@
+{
+  "id": "nda-one-way",
+  "title": "One-Way Non-Disclosure Agreement",
+  "category": "contract",
+  "subcategory": "confidentiality",
+  "jurisdiction_default": "US",
+  "description": "A unilateral confidentiality agreement where only one party (the Disclosing Party) shares confidential information.",
+  "tags": ["nda", "confidentiality", "unilateral", "one-way", "contract"],
+  "variables": [
+    { "name": "effective_date", "label": "Effective date", "type": "date", "required": true, "description": "The date the agreement takes effect." },
+    { "name": "disclosing_party_name", "label": "Disclosing Party legal name", "type": "string", "required": true, "description": "Legal name of the party sharing information." },
+    { "name": "disclosing_party_entity_type", "label": "Disclosing Party entity type", "type": "string", "required": true, "description": "e.g., Delaware corporation, sole proprietor." },
+    { "name": "disclosing_party_address", "label": "Disclosing Party address", "type": "string", "required": true, "description": "Principal place of business." },
+    { "name": "disclosing_party_signatory_name", "label": "Disclosing Party signatory name", "type": "string", "required": true, "description": "Name of person signing." },
+    { "name": "disclosing_party_signatory_title", "label": "Disclosing Party signatory title", "type": "string", "required": true, "description": "Title of the signatory." },
+    { "name": "receiving_party_name", "label": "Receiving Party legal name", "type": "string", "required": true, "description": "Legal name of the party receiving information." },
+    { "name": "receiving_party_entity_type", "label": "Receiving Party entity type", "type": "string", "required": true, "description": "e.g., Delaware corporation, individual." },
+    { "name": "receiving_party_address", "label": "Receiving Party address", "type": "string", "required": true, "description": "Principal place of business." },
+    { "name": "receiving_party_signatory_name", "label": "Receiving Party signatory name", "type": "string", "required": true, "description": "Name of person signing." },
+    { "name": "receiving_party_signatory_title", "label": "Receiving Party signatory title", "type": "string", "required": true, "description": "Title of the signatory." },
+    { "name": "purpose", "label": "Purpose", "type": "multiline", "required": true, "description": "Short description of why the information is being shared." },
+    { "name": "term_years", "label": "Term (years)", "type": "number", "required": true, "description": "How long the agreement remains in effect." },
+    { "name": "survival_years", "label": "Survival period (years)", "type": "number", "required": true, "description": "How long confidentiality obligations survive termination." },
+    { "name": "governing_law_state", "label": "Governing law (state/country)", "type": "string", "required": true, "description": "Jurisdiction whose laws govern the agreement." }
+  ]
+}

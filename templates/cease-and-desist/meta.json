@@ -1,0 +1,33 @@
+{
+  "id": "cease-and-desist",
+  "title": "Cease and Desist Letter",
+  "category": "litigation",
+  "subcategory": "pre-litigation",
+  "jurisdiction_default": "US",
+  "description": "A cease-and-desist letter directing the recipient to stop infringing conduct, with optional statutory damages language for IP claims.",
+  "tags": ["cease-and-desist", "infringement", "ip", "letter", "pre-litigation"],
+  "variables": [
+    { "name": "letter_date", "label": "Letter date", "type": "date", "required": true, "description": "Date the letter is sent." },
+    { "name": "delivery_method", "label": "Delivery method", "type": "enum", "required": true, "description": "How the letter is delivered.", "enum": ["EMAIL", "U.S. CERTIFIED MAIL, RETURN RECEIPT REQUESTED", "OVERNIGHT COURIER", "HAND DELIVERY"] },
+    { "name": "recipient_name", "label": "Recipient name", "type": "string", "required": true, "description": "Name of the person or entity engaging in the infringing conduct." },
+    { "name": "recipient_address", "label": "Recipient address", "type": "string", "required": true, "description": "Mailing address of the recipient." },
+    { "name": "recipient_salutation", "label": "Recipient salutation", "type": "string", "required": true, "description": "e.g., 'Mr. Smith', 'Sir or Madam'." },
+    { "name": "matter_subject", "label": "Matter subject", "type": "string", "required": true, "description": "Short reference line, e.g., 'Unauthorized use of [Trademark]'." },
+    { "name": "client_name", "label": "Client name", "type": "string", "required": true, "description": "Legal name of the rights holder." },
+    { "name": "infringing_conduct_description", "label": "Infringing conduct description", "type": "multiline", "required": true, "description": "Detailed description of the conduct objected to, with dates and examples where possible." },
+    { "name": "legal_theory", "label": "Legal theory", "type": "string", "required": true, "description": "e.g., 'trademark infringement and unfair competition', 'breach of contract'." },
+    { "name": "rights_at_issue", "label": "Rights at issue", "type": "string", "required": true, "description": "Which specific right(s) are being infringed (e.g., 'U.S. Trademark Reg. No. 1234567')." },
+    { "name": "specific_actions_to_cease", "label": "Specific actions to cease", "type": "multiline", "required": true, "description": "Concrete actions the recipient must stop." },
+    { "name": "removal_locations", "label": "Removal locations", "type": "string", "required": true, "description": "Where infringing materials must be removed from (e.g., websites, social channels, retail listings)." },
+    { "name": "compliance_deadline_days", "label": "Compliance deadline (days)", "type": "number", "required": true, "description": "Number of days the recipient has to comply." },
+    { "name": "compliance_deadline_date", "label": "Compliance deadline date", "type": "date", "required": true, "description": "Concrete date matching the day count." },
+    { "name": "currency", "label": "Currency", "type": "enum", "required": true, "description": "Currency referenced for any damages.", "enum": ["USD", "EUR", "GBP", "CAD", "AUD"] },
+    { "name": "sender_name", "label": "Sender name", "type": "string", "required": true, "description": "Name of the attorney sending the letter." },
+    { "name": "sender_title", "label": "Sender title", "type": "string", "required": true, "description": "e.g., 'Partner', 'Associate'." },
+    { "name": "sender_firm", "label": "Sender firm", "type": "string", "required": true, "description": "Name of the law firm." },
+    { "name": "sender_email", "label": "Sender email", "type": "string", "required": true, "description": "Sender's email." },
+    { "name": "sender_phone", "label": "Sender phone", "type": "string", "required": true, "description": "Sender's phone." },
+    { "name": "statutory_damages_available", "label": "Statutory damages available", "type": "boolean", "required": false, "description": "Whether the relevant claim allows for statutory damages (e.g., copyright)." },
+    { "name": "statutory_damages_amount", "label": "Statutory damages cap", "type": "currency", "required": false, "description": "Per-violation statutory damages cap; only used when statutory_damages_available is true." }
+  ]
+}
